@@ -1,0 +1,23 @@
+{
+  "name": "bokdam-2027",
+  "version": "1.0.0",
+  "description": "눈 내리는 마을의 복주머니를 눌러 이름이나 별명과 양력 생년월일을 입력하면 한 해의 총운이 열립니다. 같은 입력에는 같은 문구 조합이 나오는 오락용 앱입니다. 앱은 입력값을 서버로 보내거나 별도 저장하지 않습니다.",
+  "scripts": {
+    "build": "esbuild vendor-entry.js --bundle --minify --global-name=Bokdam --outfile=vendor.js --legal-comments=inline"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@tsparticles/engine": "4.6.0",
+    "@tsparticles/preset-snow": "4.6.0",
+    "canvas-confetti": "1.9.4",
+    "html2canvas": "1.4.1",
+    "korean-lunar-calendar": "0.4.0",
+    "manseryeok": "2.0.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
